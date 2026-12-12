@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:111827,55:164e63,100:0f766e&text=Ecommerce&fontColor=ffffff&fontSize=38&fontAlignY=42&desc=Project%20Overview%20%7C%20Prakash%20Chakali&descAlignY=67&descSize=14" width="100%" alt="Ecommerce banner"/>
+
+[![Stars](https://img.shields.io/github/stars/Chakaliprakash/Ecommerce?style=flat-square)](https://github.com/Chakaliprakash/Ecommerce/stargazers) [![Forks](https://img.shields.io/github/forks/Chakaliprakash/Ecommerce?style=flat-square)](https://github.com/Chakaliprakash/Ecommerce/forks) [![Last Commit](https://img.shields.io/github/last-commit/Chakaliprakash/Ecommerce?style=flat-square)](https://github.com/Chakaliprakash/Ecommerce/commits)
+
 # E-commerce
 
 <p><em>A full-stack shopping application combining a React interface, Spring Boot APIs, secure authentication, and product workflows.</em></p>
