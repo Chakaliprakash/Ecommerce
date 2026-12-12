@@ -1,20 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=195&color=0:111827,50:7c3aed,100:c084fc&text=E-commerce&fontColor=ffffff&fontSize=40&fontAlignY=40&desc=Full-Stack%20Shopping%20Application&descAlignY=64&descSize=15" width="100%" alt="E-commerce banner"/>
+# E-commerce
 
-![Frontend](https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge)
-![Backend](https://img.shields.io/badge/Backend-Spring%20%2F%20Maven-6DB33F?style=for-the-badge)
-![Project](https://img.shields.io/badge/Project-E-commerce-7c3aed?style=for-the-badge)
+<p><em>A full-stack shopping application combining a React interface, Spring Boot APIs, secure authentication, and product workflows.</em></p>
 
-[Repository](https://github.com/Chakaliprakash/Ecommerce) · [Issues](https://github.com/Chakaliprakash/Ecommerce/issues)
+[Repository](https://github.com/Chakaliprakash/Ecommerce) · [Issues](https://github.com/Chakaliprakash/Ecommerce/issues) · [Developer portfolio](https://prakash-chakali-portfolio.vercel.app/)
+
+<sub>Prakash Chakali · Project documentation</sub>
 
 </div>
 
 ---
-
-# E-commerce Application
-
-A full-stack shopping application with a React frontend and a Spring Boot REST API.
 
 ## Features
 
@@ -66,3 +62,4 @@ Use unique local credentials and a strong JWT signing secret. Do not commit prod
 ## Author
 
 [Prakash Chakali](https://github.com/Chakaliprakash)
+
